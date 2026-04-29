@@ -37,4 +37,4 @@ Runtime export restored after deleting .pnpm-store/v11/links: true
 
 ## Related Issue
 
-To be filled after filing upstream.
+https://github.com/pnpm/pnpm/issues/11385
