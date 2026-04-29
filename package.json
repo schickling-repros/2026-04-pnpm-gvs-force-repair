@@ -1,0 +1,9 @@
+{
+  "name": "2026-04-pnpm-gvs-force-repair",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.0.0",
+  "scripts": {
+    "repro": "node repro.mjs"
+  }
+}
